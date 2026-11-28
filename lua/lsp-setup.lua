@@ -96,6 +96,7 @@ require("mason-lspconfig").setup({
     "tsgo",
     "oxlint",
     "oxfmt",
+    "jdtls",
   },
 })
 
