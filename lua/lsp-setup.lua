@@ -93,7 +93,7 @@ require("mason-lspconfig").setup({
     "lua_ls",
     "jsonls",
     "yamlls",
-    "tsgo",
+    "tsc",
     "oxlint",
     "oxfmt",
     "jdtls",
